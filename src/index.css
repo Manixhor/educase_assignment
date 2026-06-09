@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #E5E7EB;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#root {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  background-color: #F7F7F7;
+  position: relative;
+  overflow-x: hidden;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 430px) {
+  body {
+    background-color: #F7F7F7;
+    align-items: flex-start;
+  }
+
+  #root {
+    max-width: 100%;
+    min-height: 100dvh;
+    box-shadow: none;
+  }
+}
